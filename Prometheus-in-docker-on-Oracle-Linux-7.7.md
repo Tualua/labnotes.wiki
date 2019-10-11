@@ -1,5 +1,9 @@
 Enable addons repo in /etc/yum.repos.d
 
+    sudo nano /etc/yum.repos.d/oracle-linux-ol7.repo
+
+Install docker
+
     sudo yum install docker docker-compose
     sudo systemctl enable docker
     sudo systemctl start docker
@@ -42,4 +46,4 @@ Setup firewalld
 
 Run container
 
-     sudo docker run -d -p 9090:9090 --user xxx:xxx --net=host -v /etc/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml -v /data/prometheus:/data/prometheus:Z prom/prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/data/prometheus
+     sudo docker run -d --restart=always --user xxx:xxx --net=host -v /etc/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml -v /data/prometheus:/data/prometheus:Z prom/prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/data/prometheus
