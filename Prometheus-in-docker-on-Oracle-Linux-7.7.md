@@ -16,14 +16,16 @@ cat /etc/passwd | grep prometheus
 Note userid xxx:xxx
 
 Edit /etc/prometheus/prometheus.yml
+
     sudo nano /etc/prometheus/prometheus.yml
 
-`scrape_configs:`
-  `# Scrape Prometheus itself every 5 seconds.`
-  `- job_name: 'prometheus'`
-    `scrape_interval: 5s`
-    `static_configs:`
-      `- targets: ['localhost:9090']`
+    scrape_configs:
+      # Scrape Prometheus itself every 5 seconds.
+      - job_name: 'prometheus'
+        scrape_interval: 5s
+        static_configs:
+          - targets: ['localhost:9090']
+
 
 Setup firewalld
 
