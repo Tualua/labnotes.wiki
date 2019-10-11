@@ -39,3 +39,7 @@ Setup firewalld
     sudo firewall-cmd --permanent --service=prometheus --add-port=9090/tcp
     sudo firewall-cmd --permanent --zone=public --add-service=prometheus
     sudo firewall-cmd --reload
+
+Run container
+
+     sudo docker run -d -p 9090:9090 --user xxx:xxx --net=host -v /etc/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml -v /data/prometheus:/data/prometheus:Z prom/prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/data/prometheus
