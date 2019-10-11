@@ -5,14 +5,20 @@ Enable addons repo in /etc/yum.repos.d
     sudo systemctl start docker
 
 Add user
+
     sudo useradd -rs /bin/false prometheus
 
-sudo mkdir /etc/prometheus
-cd /etc/prometheus/ && sudo touch prometheus.yml
-sudo mkdir -p /data/prometheus
-sudo chown prometheus:prometheus /data/prometheus /etc/prometheus/*
+Create directories
 
-cat /etc/passwd | grep prometheus
+    sudo mkdir /etc/prometheus
+    cd /etc/prometheus/ && sudo touch prometheus.yml
+    sudo mkdir -p /data/prometheus
+    sudo chown prometheus:prometheus /data/prometheus /etc/prometheus/*
+
+Find prometheus user id
+
+    cat /etc/passwd | grep prometheus
+
 Note userid xxx:xxx
 
 Edit /etc/prometheus/prometheus.yml
