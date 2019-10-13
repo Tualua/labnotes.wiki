@@ -47,3 +47,20 @@ Setup firewalld
 Run container
 
      sudo docker run -d --restart=always --user xxx:xxx --net=host -v /etc/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml -v /data/prometheus:/data/prometheus:Z prom/prometheus --config.file=/etc/prometheus/prometheus.yml --storage.tsdb.path=/data/prometheus
+
+sudo useradd -rs /bin/false blackbox_exporter
+sudo mkdir /etc/blackbox_exporter
+cd /etc/blackbox_exporter/ && sudo touch blackbox_exporter.yml
+sudo chown blackbox_exporter:blackbox_exporter /etc/blackbox_exporter/*
+cat /etc/passwd|grep blackbox_exporter
+sudo nano /etc/blackbox_exporter/blackbox_exporter.yml
+
+modules:
+  http_2xx:
+    prober: http
+    http:
+  http_post_2xx:
+    prober: http
+    http:
+      method: POST
+sudo docker run -d --restart=always --user 996:992 --net=host -v /etc/blackbox_exporter/blackbox_exporter.yml:/etc/blackbox_exporter/blackbox_exporter.yml prom/blackbox-exporter --config.file=/etc/blackbox_exporter/blackbox_exporter.yml
