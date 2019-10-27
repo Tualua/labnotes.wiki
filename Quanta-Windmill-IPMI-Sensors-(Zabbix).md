@@ -1,4 +1,4 @@
-   3828:20191015:053006.017 Added sensor: host:'192.168.16.145:623' id_type:0 id_sz:18 id:'HSC0 Stat Input 0' reading_type:0x6f ('sensor specific') type:0xc0 ('invalid') domain:'0' name:'(10.1).HSC0 StatInput 0'
+    3828:20191015:053006.017 Added sensor: host:'192.168.16.145:623' id_type:0 id_sz:18 id:'HSC0 Stat Input 0' reading_type:0x6f ('sensor specific') type:0xc0 ('invalid') domain:'0' name:'(10.1).HSC0 StatInput 0'
    3828:20191015:053006.017 Added sensor: host:'192.168.16.145:623' id_type:0 id_sz:18 id:'Thermal Limit 1 0' reading_type:0x5 ('discrete_limit_exceeded') type:0x1 ('temperature') domain:'0' name:'(64.1).Thermal Limit 1 0'
    3828:20191015:053006.017 Added sensor: host:'192.168.16.145:623' id_type:0 id_sz:18 id:'Chassis Pwr Sts 0' reading_type:0x6f ('sensor specific') type:0xc0 ('invalid') domain:'0' name:'(21.0).Chassis Pwr Sts 0'
    3828:20191015:053006.018 Added sensor: host:'192.168.16.145:623' id_type:0 id_sz:18 id:'Processor Fail  0' reading_type:0x6f ('sensor specific') type:0x7 ('processor') domain:'0' name:'(3.0).ProcessorFail  0'
