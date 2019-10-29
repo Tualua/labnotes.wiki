@@ -26,6 +26,7 @@
 **Reboot**
 
 **Check**
+
     sudo dmesg | grep -i kfd
 
 **Output should be similar to**
