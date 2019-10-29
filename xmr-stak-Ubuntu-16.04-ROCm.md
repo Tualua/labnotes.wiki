@@ -17,6 +17,8 @@
 
     sudo useradd miner --shell /bin/false
     sudo usermod miner -aG video
+    sudo mkdir /home/miner
+    sudo chown -R miner:miner /home/miner
 
     sudo wget https://raw.githubusercontent.com/Tualua/tools/master/xmr-stak.service -O /lib/systemd/system/xmr-stak.service
     sudo systemctl daemon-reload
