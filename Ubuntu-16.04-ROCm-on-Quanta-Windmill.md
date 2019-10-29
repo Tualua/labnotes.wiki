@@ -1,6 +1,6 @@
     echo "options mei-me disable_msi=1" | sudo tee /etc/modprobe.d/mei-me.conf
 
-#Reboot (it will freeze, power cycle server)
+**Reboot (it will freeze, power cycle server)**
 
     sudo apt update
     sudo add-apt-repository ppa:ondrej/php
@@ -12,7 +12,7 @@
     wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v4.18.20/linux-modules-4.18.20-041820-lowlatency_4.18.20-041820.201812030624_amd64.deb
     sudo dpkg -i *.deb
 
-#Reboot (it will freeze, powercycle server)
+**Reboot (it will freeze, powercycle server)**
 
     sudo apt install libnuma-dev
     wget -qO - http://repo.radeon.com/rocm/apt/debian/rocm.gpg.key | sudo apt-key add -
@@ -23,11 +23,12 @@
     echo 'ADD_EXTRA_GROUPS=1' | sudo tee -a /etc/adduser.conf
     echo 'EXTRA_GROUPS=video' | sudo tee -a /etc/adduser.conf
 
-#Reboot
+**Reboot**
 
-#Check
+**Check**
     sudo dmesg | grep -i kfd
 
-#Output should be similar to
+**Output should be similar to**
+
     [    3.555486] kfd kfd: Allocated 3969056 bytes on gart
     [    3.562685] kfd kfd: added device 1002:699f
